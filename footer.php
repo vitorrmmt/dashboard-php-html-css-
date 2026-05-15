@@ -1,0 +1,1 @@
+<p>&copy; <?php echo date('2026'); ?> Desenvolvido na Aula Web I</p>
